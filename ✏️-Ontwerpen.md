@@ -1,7 +1,8 @@
 # Moodboard
 Ik ben begonnen met het maken van een moodboard met behulp van Pinterest. Hier vorm ik een beeld van welke uitstraling de website moet krijgen. 
 
-<img src="" width=600>
+<img src="https://github.com/Tristandemuijnck/TheCodingGalaxy/assets/43402897/4a3fc6c7-6879-4fc3-b2b3-3e0871881c3d" width=600>
+
 
 # Lofi schetsen
 
