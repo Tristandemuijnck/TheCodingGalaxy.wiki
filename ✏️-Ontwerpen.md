@@ -6,7 +6,7 @@ Ik ben begonnen met het maken van een moodboard met behulp van Pinterest. Hier v
 
 # Lofi schetsen
 
-Vervolgens ben ik aan de slag gegaan met het maken van een lofi schets. Ik heb ervoor gekozen om eerst een landing page hero te maken om daarna door te kunnen klikken naar de tools. Ik maak beide mobile en desktop schetsen, omdat ik werk volgens het mobile first principe.
+Vervolgens ben ik aan de slag gegaan met het maken van een lofi schets. Ik heb ervoor gekozen om eerst een landing page hero te maken om daarna door te kunnen klikken naar de posts & tools. Ik maak beide mobile en desktop schetsen, omdat ik werk volgens het mobile first principe.
 
 ## Desktop
 | <img src="" width=600> |
@@ -15,34 +15,32 @@ Vervolgens ben ik aan de slag gegaan met het maken van een lofi schets. Ik heb e
 
 | <img src="" width=600> |
 |:-:|
-| Top Picks section |
+| Latest posts section |
 
 | <img src="" width=600> |
 |:-:|
-| Tools section |
+| Top tools section |
 
 ## Mobile
 | <img src="" height=600> |
 |:-:|
-| Landing Page - Hero & Top Picks |
+| Landing Page - Hero & Latest posts |
 
 | <img src="" height=600> | <img src="" height=600> |
 |:-:|:-:|
-| Tools - Optie 1 | Tools - Optie 2 |
-
-| <img src="" height=600> |
-|:-:|
-| Tools - Optie 3 |
+| Top tools - Optie 1 |
 
 # Kleurschema
 Ik maak gebruik van [ColorSpace](https://mycolor.space/) om een kleurschema te kiezen voor de website. Na een aantal opties bekeken te hebben, ben ik op het volgende kleurschema uitgekomen.
 
+Ik heb ervoor gekozen om zwart en wit te gebruiken om een simpel kleurenpalet te houden. Verder gebruik ik paars als accent als ik ergens extra aandacht wil trekken. De uiteindelijke kleuren zijn als volgt: 
 
-Ik heb ervoor gekozen om 2 kleuren uit te kiezen van dit schema om een simpel kleurenpalet te houden. Verder gebruik ik wit als tekstkleur. De uiteindelijke kleuren zijn als volgt: 
+- Primary: #EBEAE8
+- Secondary: #090909
+- Accent: #7842D8
 
-- Primary: #391562
-- Secondary: #006CAD
-- Color: #FFFFFF
+Ook heb ik de kleuren getest met Realtime Colors. Dit geeft inzicht hoe de kleuren er in website context uit komen te zien.
+https://www.realtimecolors.com/?colors=130e01-ebeae8-ebeae8-090909-7842d8&fonts=Poppins-Poppins
 
 # HiFi schets
 
