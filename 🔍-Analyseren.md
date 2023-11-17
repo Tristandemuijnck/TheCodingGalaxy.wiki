@@ -1,7 +1,7 @@
 # Achtergrond
-TheCodingGalaxy is een hobby project waar ik verschillende online dev tools bij elkaar verzamelen en categoriseer. Twee van mijn medestudenten zijn ook aan de slag gegaan met een hobby project en dit gaf mij ook het idee om een nieuw hobby project te beginnen.
+TheCodingGalaxy is een project waar ik verschillende online dev tools bij elkaar verzamelen en categoriseer. Ook dient het als een plek waar ik mijn bevindingen op het gebied van frontend development & design kan delen.
 
-De reden voor het maken van dit project is het makkelijker maken om verschillende tools te vinden. Ik heb op dit moment al deze tools in mijn bookmarks staan, maar het is hier niet altijd even makkelijk om de juiste tool te vinden als ik de naam even niet weet. Ik wil aan de hand van preview images het makkelijker maken om de tools de vinden aan de hand van een image i.p.v. het zoeken naar een naam.
+De reden voor het maken van dit project is het makkelijker maken om verschillende tools te vinden. Ik heb op dit moment al deze tools in mijn bookmarks staan, maar het is hier niet altijd even makkelijk om de juiste tool te vinden als ik de naam even niet weet. Ik wil aan de hand van preview images het makkelijker maken om de tools de vinden aan de hand van een image i.p.v. het zoeken naar een naam. Daarnaast wil ik graag bijhouden wat ik heb geleerd wat betreft nieuwe technieken of principes.
 
 # Projectplanning
 Ik ga het project als volgt indelen:
