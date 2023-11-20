@@ -3,7 +3,6 @@ Ik ben begonnen met het maken van een moodboard met behulp van Pinterest. Hier v
 
 <img src="https://github.com/Tristandemuijnck/TheCodingGalaxy/assets/43402897/4a3fc6c7-6879-4fc3-b2b3-3e0871881c3d" width=600>
 
-
 # Lofi schetsen
 
 Vervolgens ben ik aan de slag gegaan met het maken van een lofi schets. Ik heb ervoor gekozen om eerst een landing page hero te maken om daarna door te kunnen klikken naar de posts & tools. Ik maak beide mobile en desktop schetsen, omdat ik werk volgens het mobile first principe.
@@ -37,8 +36,18 @@ Ik heb ervoor gekozen om zwart en wit te gebruiken om een simpel kleurenpalet te
 
 Ook heb ik de kleuren getest met [Realtime Colors](https://www.realtimecolors.com/?colors=130e01-ebeae8-ebeae8-090909-7842d8&fonts=Poppins-Poppins). Dit geeft inzicht hoe de kleuren er in website context uit komen te zien.
 
-
 # HiFi schets
+Nu het kleurenschema duidelijk is kan ik beginnen aan de HiFi schets. Deze begint uiteraard met een Mobile versie en wordt uitgebreid naar een Desktop versie.
+
+## Mobile HiFi
+| <img src="https://github.com/Tristandemuijnck/TheCodingGalaxy/assets/43402897/6b6bda86-8f99-497f-8023-207d25e16f30" height=600> | <img src="https://github.com/Tristandemuijnck/TheCodingGalaxy/assets/43402897/f90b3c5e-e5db-4b93-8c88-8a4a2b62e372" height=600> | <img src="https://github.com/Tristandemuijnck/TheCodingGalaxy/assets/43402897/3ac41de4-ffeb-4886-a541-6d74c1406829" height=600> |
+|:-:|:-:|:-:|
+| Landing Page - Hero | Landing Page - Latest posts | Landing Page - Top tools|
+
+## Desktop HiFi
+| <img src="https://github.com/Tristandemuijnck/TheCodingGalaxy/assets/43402897/5e1ffa70-a49d-4490-8a66-5fe3e6bb15ea" width=400> | <img src="https://github.com/Tristandemuijnck/TheCodingGalaxy/assets/43402897/2dec5c5c-5f57-45c7-bfa6-bd777fc5c4a0" width=400> | <img src="https://github.com/Tristandemuijnck/TheCodingGalaxy/assets/43402897/8fe3e6ce-c3f9-40ec-b802-2878bff4cf6e" width=400> |
+|:-:|:-:|:-:|
+| Landing Page - Hero | Landing Page - Latest posts | Landing Page - Top tools|
 
 # Datamodel
 <img src="https://github.com/Tristandemuijnck/TheCodingGalaxy/assets/43402897/495e4a2c-6749-46e1-b523-b6bdc4ba752b" width=600>
