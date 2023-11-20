@@ -41,7 +41,7 @@ Ook heb ik de kleuren getest met [Realtime Colors](https://www.realtimecolors.co
 # HiFi schets
 
 # Datamodel
-<img src=“https://github.com/Tristandemuijnck/TheCodingGalaxy/assets/43402897/495e4a2c-6749-46e1-b523-b6bdc4ba752b” width=600>
+<img src="https://github.com/Tristandemuijnck/TheCodingGalaxy/assets/43402897/495e4a2c-6749-46e1-b523-b6bdc4ba752b" width=600>
 
 
 ## Bronnen 
