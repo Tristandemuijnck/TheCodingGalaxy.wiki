@@ -10,7 +10,7 @@ Ik ga het project als volgt indelen:
 - LoFi schetsen maken. 
   - Ruwe weergave van layout/elementen.
 - Kleurschema's bepalen.
-  - Gebruik maken van [**ColorSpace**](https://mycolor.space/). (Een van de dev tools)
+  - Gebruik maken van [**ColorSpace**](https://mycolor.space/) en [Realtime Colors](https://www.realtimecolors.com/?colors=130e01-fffaeb-ff8400-fff5d6-cf4307&fonts=Poppins-Poppins).
 - HiFi ontwerp maken.
   - Hierbij maak ik gebruik van **Figma**.
 - Benodigde datamodellen schetsen.
