@@ -40,7 +40,7 @@ Ook heb ik de kleuren getest met [Realtime Colors](https://www.realtimecolors.co
 Nu het kleurenschema duidelijk is kan ik beginnen aan de HiFi schets. Deze begint uiteraard met een Mobile versie en wordt uitgebreid naar een Desktop versie.
 
 ## Mobile HiFi
-| <img src="https://github.com/Tristandemuijnck/TheCodingGalaxy/assets/43402897/6b6bda86-8f99-497f-8023-207d25e16f30" height=600> | <img src="https://github.com/Tristandemuijnck/TheCodingGalaxy/assets/43402897/f90b3c5e-e5db-4b93-8c88-8a4a2b62e372" height=600> | <img src="https://github.com/Tristandemuijnck/TheCodingGalaxy/assets/43402897/3ac41de4-ffeb-4886-a541-6d74c1406829" height=600> |
+| <img src="https://github.com/Tristandemuijnck/TheCodingGalaxy/assets/43402897/6b6bda86-8f99-497f-8023-207d25e16f30" width=300> | <img src="https://github.com/Tristandemuijnck/TheCodingGalaxy/assets/43402897/f90b3c5e-e5db-4b93-8c88-8a4a2b62e372" width=300> | <img src="https://github.com/Tristandemuijnck/TheCodingGalaxy/assets/43402897/3ac41de4-ffeb-4886-a541-6d74c1406829" width=300> |
 |:-:|:-:|:-:|
 | Landing Page - Hero | Landing Page - Latest posts | Landing Page - Top tools|
 
