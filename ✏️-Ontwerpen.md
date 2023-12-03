@@ -28,13 +28,20 @@ Vervolgens ben ik aan de slag gegaan met het maken van een lofi schets. Ik heb e
 # Kleurschema
 Ik maak gebruik van [ColorSpace](https://mycolor.space/) om een kleurschema te kiezen voor de website. Na een aantal opties bekeken te hebben, ben ik op het volgende kleurschema uitgekomen.
 
-Ik heb ervoor gekozen om zwart en wit te gebruiken om een simpel kleurenpalet te houden. Verder gebruik ik paars als accent als ik ergens extra aandacht wil trekken. De uiteindelijke kleuren zijn als volgt: 
+Ik heb ervoor gekozen om zwart en wit te gebruiken om een simpel kleurenpalet te houden. De uiteindelijke kleuren zijn als volgt: 
 
 - Primary: #EBEAE8
 - Secondary: #090909
-- Accent: #7842D8
 
 Ook heb ik de kleuren getest met [Realtime Colors](https://www.realtimecolors.com/?colors=130e01-ebeae8-ebeae8-090909-7842d8&fonts=Poppins-Poppins). Dit geeft inzicht hoe de kleuren er in website context uit komen te zien.
+
+<img src="https://github.com/Tristandemuijnck/TheCodingGalaxy/assets/43402897/4a2691bc-b4f7-41dc-88a0-922ea8b5bc80" width="400">
+
+# Fonts
+Ik maak gebruik van de volgende fonts:
+
+<img src="https://github.com/Tristandemuijnck/TheCodingGalaxy/assets/43402897/0c6d3fa2-5090-45a8-801a-4a8217c85653"  width="500">
+
 
 # HiFi schets
 Nu het kleurenschema duidelijk is kan ik beginnen aan de HiFi schets. Deze begint uiteraard met een Mobile versie en wordt uitgebreid naar een Desktop versie.
